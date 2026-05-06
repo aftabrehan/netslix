@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "axios": "^0.26.1",
+    "axios": "^0.31.1",
     "caniuse-lite": "^1.0.30001450",
     "movie-trailer": "^2.1.0",
     "next": "12.1.4",
